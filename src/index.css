@@ -1,3 +1,4 @@
+/* Global Body Styles */
 body {
     margin: 0;
     font-family:
@@ -13,6 +14,7 @@ code {
         source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
 }
 
+/* Navbar & Footer Styles */
 .nav-link {
     margin-left: 40px;
     font-weight: 600;
@@ -26,4 +28,142 @@ footer a {
 }
 footer a:hover {
     color: #387ed1;
+}
+
+/* ==========================================================================
+   SUPPORT HERO SECTION STYLES (MATCHES ZERODHA DESIGN)
+   ========================================================================== */
+
+.support-hero-section {
+    background-color: #387ed1; 
+    padding: 60px 20px 90px 20px;
+    color: #ffffff;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.support-hero-container {
+    max-width: 1050px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.support-hero-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 45px;
+}
+
+.support-hero-nav h4 {
+    font-size: 1.15rem;
+    font-weight: 500;
+    margin: 0;
+    opacity: 0.95;
+}
+
+.support-hero-nav a {
+    color: #ffffff;
+    text-decoration: underline;
+    font-size: 1rem;
+    opacity: 0.95;
+}
+
+.support-hero-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.support-hero-left {
+    flex: 1 1 500px;
+    max-width: 540px;
+}
+
+.support-hero-left h1 {
+    font-size: 1.85rem;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    max-width: 440px; /* Forces text wrap exactly like the image */
+}
+
+.support-search-box {
+    width: 100%;
+    max-width: 480px;
+    height: 54px;
+    padding: 0 24px;
+    font-size: 14px;
+    color: #444444;
+    border: none;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+.support-search-box::placeholder {
+    color: #777777;
+}
+
+.support-search-box:focus {
+    outline: none;
+}
+
+.support-sub-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    max-width: 480px;
+}
+
+.support-sub-links a {
+    color: #ffffff;
+    text-decoration: underline;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.support-hero-right {
+    flex: 1 1 350px;
+    padding-left: 20px;
+}
+
+.support-hero-right h2 {
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+    letter-spacing: 0.2px;
+}
+
+.support-hero-right ol {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.support-hero-right li {
+    font-size: 14.5px;
+    line-height: 2.6;
+    margin-bottom: 8px;
+}
+
+.support-hero-right a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Responsive Rules for Small Devices */
+@media (max-width: 768px) {
+    .support-hero-section {
+        padding: 40px 15px 60px 15px;
+    }
+    .support-hero-grid {
+        flex-direction: column;
+        gap: 50px;
+    }
+    .support-hero-right {
+        padding-left: 0;
+    }
+    .support-hero-left h1 {
+        font-size: 1.6rem;
+    }
 }
